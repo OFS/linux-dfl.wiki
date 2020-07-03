@@ -1,1 +1,19 @@
-Welcome to the linux-dfl wiki!
+# Linux FPGA Device Feature List (DFL) Driver
+
+The Linux DFL driver provides support for FPGA devices that are designed to support the Device Feature List. The DFL, which is implemented in RTL, consists of a self-describing data structure in the PCI BAR space that allows the DFL driver to automatically load the drivers required for a given FPGA configuration.
+
+## Branches
+
+### fpga-upstream-dev
+The fpga-upstream-dev branch consists of patches that Intel is currently in the process of submitting to the upstream linux kernel. Consistent with the upstreaming process, this branch will be rebased for each new version of the mainline linux kernel. The current convention is to rebase these patches onto the latest *-rc1 kernel. The first version of the fpga-upstream-dev branch is based on 5.7-rc1. When advancing to a new version, older versions will be renamed to append the version number (e.g. fpga-upstream-dev-5.7-rc1) and will be kept around as a reference.
+
+### fpga-ofs-dev
+The fpga-ofs-dev branch is provided as a service to Intel customers to facilitate their driver development for Intel FPGA based products. This branch consists of a set of patches on top of the fpga-upstream-dev branch. Most of these additional patches will eventually be submitted upstream, but should be considered "not fully baked". They will likely be refined or replaced before they are moved into fpga-upstream-dev and eventually submitted to the upstream linux community.
+
+Note that because these patches sit on top fpga-upstream-dev, these patches are rebased every time fpga-upstream-dev changes.
+
+When advancing to a new kernel version, older versions will be renamed to append the version number. Unlike the fpga-upstream-dev branches, saved versions of the fpga-ofs-dev branches will be based on the the final *.0 kernel version. For example, when the 5.7-rc1 version of fpga-upstream-dev is saved aside as fpga-upstream-dev-5.7-rc1, fpga-ofs-dev will be rebased onto kernel version 5.7.0, and will be saved as fpga-ofs-dev-5.7.0. Additional bug fixes may be applied on the most recent fpga-ofs-dev branch.
+
+## Kernel Configuration
+
+## Documentation
