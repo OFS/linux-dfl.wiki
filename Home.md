@@ -18,5 +18,8 @@ When advancing to a new kernel version, older versions will be renamed to append
 This is the current stable version of fpga-ofs-dev, rebased onto the 5.7.0 upstream kernel. This branch will only receive critical bug fixes. All new development can be found on the fpga-ofs-dev branch.
 
 ## Kernel Configuration
+The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/configs) directory at the top level of the kernel source tree. The [n3000_d5005_defconfig](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/n3000_d5005_defconfig) file contains the configuration parameters that are required to enable the features that are provided by the linux DFL driver. The [readme.txt](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/readme.txt) file in the same directory explains how to modify your current kernel configuration to incorporate these new parameters.
+
+**Note:** If you are starting with a kernel configuration file from a significantly different kernel version (e.g. 3.14 vs 5.7), then you may see warning messages associated with configuration parameters that have changed or been removed between kernel versions. Be sure to evaluate any warning messages to determine if additional configuration changes are required to maintain your desired set of features.
 
 ## Documentation
