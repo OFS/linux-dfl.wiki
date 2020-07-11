@@ -26,7 +26,7 @@ The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linu
 
 ### Framework Documentation
 
-*[FPGA Device Feature List (DFL) Framework](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl.rst)
+* [FPGA Device Feature List (DFL) Framework](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl.rst)
 
 ### Sysfs Files
 
