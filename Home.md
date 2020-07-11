@@ -23,3 +23,15 @@ The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linu
 **Note:** If you are starting with a kernel configuration file from a significantly different kernel version (e.g. 3.14 vs 5.7), then you may see warning messages associated with configuration parameters that have changed or been removed between kernel versions. Be sure to evaluate any warning messages to determine if additional configuration changes are required to maintain your desired set of features.
 
 ## Documentation
+
+### Sysfs Files
+
+* [Documentation/ABI/testing/sysfs-bus-dfl](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-bus-dfl)
+* [Documentation/ABI/testing/sysfs-platform-dfl-fme](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-platform-dfl-fme)
+* [Documentation/ABI/testing/sysfs-bus-dfl-devices-emif](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-bus-dfl-devices-emif)
+* [Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios)
+* [Documentation/ABI/testing/sysfs-class-ifpga-sec-mgr](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-class-ifpga-sec-mgr)
+* [Documentation/ABI/testing/sysfs-class-net-dfl-eth-group](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-class-net-dfl-eth-group)
+* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
+* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl](https://github.com/OPAE/linux-dfl/blob/master/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl)
+* Documentation/fpga/dfl.rst
