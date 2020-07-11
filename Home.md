@@ -28,7 +28,6 @@ The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linu
 
 * [Documentation/ABI/testing/sysfs-bus-dfl](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl)
 * [Documentation/ABI/testing/sysfs-platform-dfl-fme](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-platform-dfl-fme)
-* [Documentation/ABI/testing/sysfs-platform-dfl-fme](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-platform-dfl-fme)
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-emif](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-emif)
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios)
 * [Documentation/ABI/testing/sysfs-class-ifpga-sec-mgr](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-ifpga-sec-mgr)
