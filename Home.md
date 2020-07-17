@@ -42,3 +42,4 @@ The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linu
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl)
 * [Documentation/ABI/testing/sysfs-bus-vfio-mdev](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-vfio-mdev)
+* [Documentation/ABI/testing/sysfs-bus-pci](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-pci)
