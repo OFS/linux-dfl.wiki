@@ -1,6 +1,12 @@
-The DFL driver makes extensive use regmap framework in the linux kernel.  The following are some examples of regmaps used by DFL drivers:
-* The regmap to interface to the [SPI-Altera SPI master controller driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/fpga/dfl-spi-altera.c) 
-* The regmap to interface to the [Stratix10 High Speed Serial Interface](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/drivers/net/ethernet/intel/s10hssi.c)
-* The regmap to interface to the registers in the [Intel Max10 BMC](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/mfd/intel-m10-bmc.c)
+The DFL driver makes extensive use of the regmap framework in the linux kernel.  The following are some examples of regmaps used by DFL drivers:
+* [SPI-Altera SPI master controller driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/fpga/dfl-spi-altera.c) 
+* [Stratix10 High Speed Serial Interface](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/drivers/net/ethernet/intel/s10hssi.c)
+* [Intel Max10 BMC](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/mfd/intel-m10-bmc.c)
+If the kernel is configured with CONFIG_DEBUG_FS enabled, a directory under /sys/kernel/debug/regmap will be created for each suitably config regmap object that is created in the kernel.  The created directory will have the following file entries:
+* name - the driver name associated with the regmap
+* range - the valid register ranges of the regmap
+* registers - the file used to read and write the actual registers associated with the regmap
+* access - an encoding of the various access permissions to each register
+
 
 
