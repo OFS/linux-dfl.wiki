@@ -1,0 +1,5 @@
+The DFL driver makes extensive use regmap framework in the linux kernel.  The following are some examples of regmaps used by DFL drivers:
+* The regmap to interface to the SPI-Altera SPI master controller driver
+* The regmap to interface to the Stratix10 High Speed Serial Interface
+* The regmap to interface to the registers in the Intel Max10 BMC
+
