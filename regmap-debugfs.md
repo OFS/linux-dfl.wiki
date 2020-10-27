@@ -13,6 +13,10 @@ If the kernel is configured with CONFIG_DEBUG_FS enabled, a directory under /sys
 
 By default, the registers are read only, and one can read all the registers in the regmap by simply cat'ng the registers file.  However, cat'ng the registers file of a very large or very slow regmap can take a long time (e.g. cat'ng the Intel Max10 BMC regmap can take an hour).  The regmap_debugfs python module can be used to more precisely and programmatically interact with large regmaps by providing API to read and write individual registers in a regmap.
 
+Giving write access to regmaps via debugfs is considered somewhat dangerous.  Therefore one must manually enable writing from debugfs by actually editing [regmap-debugfs.c](https://github.com/OPAE/linux-dfl/blob/45035a9ae1c102b48b8d62ee975f753ed8395cac/drivers/base/regmap/regmap-debugfs.c#L294).  The kernel in the fpga-ofs-dev branch has this change enabled.  This change is intended for development and hardware bring up only.
+
+
+
 
 
 
