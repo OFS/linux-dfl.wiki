@@ -11,5 +11,9 @@ If the kernel is configured with CONFIG_DEBUG_FS enabled, a directory under /sys
 * registers - the file used to read and write the actual registers associated with the regmap
 * access - an encoding of the various access permissions to each register
 
+By default, the registers are read only, and one can read all the registers in the regmap by simply cat'ng the registers file.  However, cat'ng the registers file of a very large or very slow regmap can take a long time (e.g. cat'ng the Intel Max10 BMC regmap can take an hour).  The regmap_debugfs python module can be used to more precisely and programmatically interact with large regmaps by providing API to read and write individual registers in a regmap.
+
+
+
 
 
