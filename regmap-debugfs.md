@@ -4,12 +4,14 @@ The DFL driver makes extensive use of the regmap framework in the linux kernel. 
 * [Stratix10 High Speed Serial Interface](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/drivers/net/ethernet/intel/s10hssi.c)
 * [Intel Max10 BMC](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/mfd/intel-m10-bmc.c)
 
-If the kernel is configured with CONFIG_DEBUG_FS enabled, a directory under /sys/kernel/debug/regmap will be created for each suitably config regmap object that is created in the kernel.  The created directory will have the following file entries:
+If the kernel is configured with CONFIG_DEBUG_FS enabled, a directory under /sys/kernel/debug/regmap will be created for each suitably configured regmap object that is created in the kernel.  The created directory will have the following file entries:
 
 * name - the driver name associated with the regmap
 * range - the valid register ranges of the regmap
 * registers - the file used to read and write the actual registers associated with the regmap
 * access - an encoding of the various access permissions to each register
+
+At a minimum, a regmap created in the kernel must have a non-zero [max_register field in its configuration](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/fpga/dfl-spi-altera.c#L105).  Additionally [access tables](https://github.com/OPAE/linux-dfl/blob/45035a9ae1c102b48b8d62ee975f753ed8395cac/drivers/net/ethernet/intel/s10hssi.c#L453) can be provided to give a more detailed description of the regmap.
 
 By default, the registers are read only, and one can read all the registers in the regmap by simply cat'ng the registers file.  However, cat'ng the registers file of a very large or very slow regmap can take a long time (e.g. cat'ng the Intel Max10 BMC regmap can take an hour).  The regmap_debugfs python module can be used to more precisely and programmatically interact with large regmaps by providing API to read and write individual registers in a regmap.
 
