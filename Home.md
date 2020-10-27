@@ -33,7 +33,7 @@ When using SRIOV, it may also be necessary to add **pci=realloc** to the kernel 
 configuration.
 
 ## Kernel Packaging
-The kernel makefile supports build targets for building .rpm and .deb packages:
+The kernel Makefile supports build targets for building .rpm and .deb packages:
 
 * rpm-pkg:      Build both source and binary RPM kernel packages
 * binrpm-pkg:   Build only the binary kernel RPM package
