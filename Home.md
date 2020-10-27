@@ -12,10 +12,10 @@ The fpga-ofs-dev branch is provided as a service to Intel customers to facilitat
 
 Note that because these patches sit on top fpga-upstream-dev, these patches are rebased every time fpga-upstream-dev changes.
 
-When advancing to a new kernel version, older versions will be renamed to append the version number. Unlike the fpga-upstream-dev branches, saved versions of the fpga-ofs-dev branches will be based on the the final *.0 kernel version. For example, when the 5.7-rc1 version of fpga-upstream-dev is saved aside as fpga-upstream-dev-5.7-rc1, fpga-ofs-dev will be rebased onto kernel version 5.7.0, and will be saved as fpga-ofs-dev-5.7.0. Additional bug fixes may be applied on the most recent fpga-ofs-dev branch.
+When advancing to a new kernel version, older versions will be renamed to append the version number. Unlike the fpga-upstream-dev branches, saved versions of the fpga-ofs-dev branches will be based on the the final *.0 kernel version. For example, when the 5.7-rc1 version of fpga-upstream-dev is saved aside as fpga-upstream-dev-5.7-rc1, fpga-ofs-dev will be rebased onto kernel version 5.7.0, and will be saved as fpga-ofs-dev-5.7.0. Additional bug fixes may be applied on the most recent fpga-ofs-dev-5.*.0 branch.
 
-### fpga-ofs-dev-5.7.0
-This is the current stable version of fpga-ofs-dev, rebased onto the 5.7.0 upstream kernel. This branch will only receive critical bug fixes. All new development can be found on the fpga-ofs-dev branch.
+### fpga-ofs-dev-5.8.0
+This is the current stable version of fpga-ofs-dev, rebased onto the 5.8.0 upstream kernel. This branch will only receive critical bug fixes. All new development can be found on the fpga-ofs-dev branch.
 
 ## Kernel Configuration
 ### Config File
