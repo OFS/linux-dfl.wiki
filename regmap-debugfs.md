@@ -17,6 +17,8 @@ By default, the registers are read only, and one can read all the registers in t
 
 Giving write access to regmaps via debugfs is considered somewhat dangerous.  Therefore one must manually enable writing from debugfs by actually editing [regmap-debugfs.c](https://github.com/OPAE/linux-dfl/blob/45035a9ae1c102b48b8d62ee975f753ed8395cac/drivers/base/regmap/regmap-debugfs.c#L294).  The kernel in the fpga-ofs-dev branch has this change enabled.  This change is intended for development and hardware bring up only.
 
+The full functionality described above supporting 3 different regmaps in the kernel was introduced in [fpga-upstream-dev-5.9-rc1](https://github.com/OPAE/linux-dfl/tree/fpga-upstream-dev-5.9-rc1) branch.  Debugfs support for the Intel Max10 BMC regmap is also available in the [fpga-ofs-dev-5.7.0](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev-5.7.0) and [fpga-ofs-dev-5.8.0](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev-5.8.0) branches.  
+
 
 
 
