@@ -1,0 +1,76 @@
+# Build linux-dfl kernel
+One option for using the linux-dfl driver is to simply build the desired kernel from the linux-dfl repo and install it on your system. This should just work for recent distributions; for older distributions you may run into incompatibilities.
+
+## Install Development Packages for Your OS
+Before you can build a kernel on your system, you will need to make sure that
+you have the necessary build packages. The necessary tools can be installed
+individually, or in some cases, by package group.
+
+This [page](https://www.kernel.org/doc/html/v5.8/process/changes.html) on [kernel.org](https://www.kernel.org/) gives an overview of the tool versions required to build a kernel. The list of tools is a superset of what you need. Of particular interest is the minimum gcc version which changed recently. One implication of this change is that the RHEL7/CentOS7 compiler cannot compile mainline kernels newer than version 5.7. The kernel build system will detect the old compiler and simply refuse to build. More recent OS distributions have newer compilers and should be able to build the latest kernels.
+
+Package names can vary by  distribution. The following links are provided as a reference for identifying the development packages that you need to build a kernel. You can ignore most of these content on these pages, but pay special attention to the preparation / prerequisite steps.
+
+- [Ubuntu Development Packages](https://wiki.ubuntu.com/KernelTeam/GitKernelBuild)
+- [Fedora development packages](https://fedoraproject.org/wiki/BuildingUpstreamKernel)
+- [RedHat / CentOS Development Packages](https://wiki.centos.org/HowTos/Custom_Kernel)
+
+## Prepare the Kernel Source
+
+    git clone https://github.com/OPAE/linux-dfl.git
+    cd linux-dfl
+    git checkout fpga-ofs-dev-5.8.0
+
+## Configure the kernel
+Start with the configuration used by your existing kernel. In most cases, this file is available in /boot:
+
+    cp /boot/config-`uname -r` .config
+
+Append the configuration parameters required to enable the linux-dfl driver:
+
+    cat configs/n3000_d5005_defconfig >> .config
+
+Customize the kernel version string to distinguish it as a DFL kernel, and to clearly reference the git source:
+
+    echo 'CONFIG_LOCALVERSION="-dfl"' >> .config
+    echo 'CONFIG_LOCALVERSION_AUTO=y' >> .config
+
+Rebuild the configuration file. This command verifies module dependencies for the current kernel and builds a consistent configuration file. It begins with the configuration parameters from the .config file that you created and accepts the defaults for any unknown configuration parameters:
+
+    make olddefconfig
+
+You may see some errors like this:
+
+    symbol value 'm' invalid for CHELSIO_IPSEC_INLINE
+
+These indicates that the nature of the config has changed between the currently executing kernel and the kernel that you are building. The option "m" to build a kernel module is no longer a valid option, and the default behavior is to simply turn the option off.  However the option can likely be turned back on by setting it to 'y'. If you want to turn the option back on, you can change it to 'y' and re-run
+"make olddefconfig":
+
+    echo 'CONFIG_CHELSIO_IPSEC_INLINE=y' >> .config
+    make olddefconfig
+
+If you build with CONFIG_LOCALVERSION_AUTO turned off, you may see a '+' character appended to the kernel version. This is an indication that there are commits on the branch beyond the last tagged version of the kernel. If the '+' character creates problems for you, then you can avoid it by setting LOCALVERSION= in your environment:
+
+    export LOCALVERSION=
+
+If you would like to make additional changes to your config, the recommended way to do this is through the kernel build menu system:
+
+    make menuconfig
+
+## Build the kernel
+
+Linux kernel builds take advantage of multiple processors to parallelize the build process. You can see how many processors are available to you with the nproc command, and then specify how many make threads you want to use with the -j option. Note that number of threads can exceed the number of processors. In this case, I am setting the number of threads to the number of processors in the system.
+
+    make -j `nproc`
+    sudo make -j `nproc` modules_install
+    sudo make -j `nproc` install
+
+If you want to build a .rpm or .deb kernel package, then you can skip the last three commands and instead do one of the following:
+
+    rpm-pkg: Build both source and binary RPM kernel packages
+    binrpm-pkg: Build only the binary kernel RPM package
+    deb-pkg: Build both source and binary deb kernel packages
+    bindeb-pkg: Build only the binary kernel deb package
+
+If you are concerned about the size of the resulting package and binaries, you can significantly reduce the size of the package and object files by using the make variable INSTALL_MOD_STRIP. For example:
+
+    make INSTALL_MOD_STRIP=1 binrpm-pkg
