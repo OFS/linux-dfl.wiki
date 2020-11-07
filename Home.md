@@ -32,7 +32,7 @@ To use SRIOV and pass a VF to a virtual machine, you must add **intel_iommu=on**
 When using SRIOV, it may also be necessary to add **pci=realloc** to the kernel command line. For additional information regarding this command line option, see [https://access.redhat.com/solutions/37376](https://access.redhat.com/solutions/37376).
 configuration.
 
-## Kernel Packaging
+## Kernel Packaging (.rpm or .deb)
 The kernel Makefile supports build targets for building .rpm and .deb packages:
 
 * rpm-pkg:      Build both source and binary RPM kernel packages
