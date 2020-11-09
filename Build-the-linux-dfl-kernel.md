@@ -10,9 +10,9 @@ This [page](https://www.kernel.org/doc/html/v5.8/process/changes.html) on [kerne
 
 Package names can vary by  distribution. The following links are provided as a reference for identifying the development packages that you need to build a kernel. You can ignore most of these content on these pages, but pay special attention to the preparation / prerequisite steps.
 
-- [Ubuntu Development Packages](https://wiki.ubuntu.com/KernelTeam/GitKernelBuild)
+- [Ubuntu development packages](https://wiki.ubuntu.com/KernelTeam/GitKernelBuild)
 - [Fedora development packages](https://fedoraproject.org/wiki/BuildingUpstreamKernel)
-- [RedHat / CentOS Development Packages](https://wiki.centos.org/HowTos/Custom_Kernel)
+- [RedHat / CentOS development packages](https://wiki.centos.org/HowTos/Custom_Kernel)
 
 ## Prepare the Kernel Source
 
