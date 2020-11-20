@@ -48,6 +48,8 @@ If you are concerned about the size of the resulting package and binaries, you c
 ### Framework Documentation
 
 * [FPGA Device Feature List (DFL) Framework](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl.rst)
+* [N3000 Nios Private Feature Driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl-n3000-nios.rst)
+* [FPGA Security Manager Class Driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/fpga-sec-mgr.rst)
 
 ### Sysfs Files
 
