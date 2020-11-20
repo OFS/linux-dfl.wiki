@@ -66,3 +66,10 @@ If you are concerned about the size of the resulting package and binaries, you c
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl)
 * [Documentation/ABI/testing/sysfs-bus-vfio-mdev](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-vfio-mdev)
 * [Documentation/ABI/testing/sysfs-bus-pci](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-pci)
+
+### FPGA Regions
+
+DFL devices do not use *device tree*, but the following device tree documentation provides a lot of useful information about FPGA regions and bridges.
+
+* [FPGA Region Device Tree Binding](https://github.com/torvalds/linux/blob/master/Documentation/devicetree/bindings/fpga/fpga-region.txt)
+
