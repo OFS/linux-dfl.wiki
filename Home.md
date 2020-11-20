@@ -47,6 +47,11 @@ If you are concerned about the size of the resulting package and binaries, you c
 ## Documentation
 ### Framework Documentation
 
+* [Introduction to FPGA Frameworks](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/intro.rst)
+* [FPGA Bridge](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-bridge.rst)
+* [FPGA Region](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-region.rst)
+* [FPGA Manager](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-mgr.rst)
+* [In-kernel API for FPGA Programming](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-programming.rst)
 * [FPGA Device Feature List (DFL) Framework](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl.rst)
 * [N3000 Nios Private Feature Driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl-n3000-nios.rst)
 * [FPGA Security Manager Class Driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/fpga-sec-mgr.rst)
