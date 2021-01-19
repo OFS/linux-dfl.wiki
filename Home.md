@@ -14,6 +14,8 @@ Note that because these patches sit on top fpga-upstream-dev, these patches are 
 
 When advancing to a new kernel version, older versions will be renamed to append the version number. Unlike the fpga-upstream-dev branches, saved versions of the fpga-ofs-dev branches will be based on the the final *.0 kernel version. For example, when the 5.7-rc1 version of fpga-upstream-dev is saved aside as fpga-upstream-dev-5.7-rc1, fpga-ofs-dev will be rebased onto kernel version 5.7.0, and will be saved as fpga-ofs-dev-5.7.0. Additional bug fixes may be applied on the most recent fpga-ofs-dev-5.*.0 branch.
 
+The most recent long term support (LTS) kernel will be maintained with both bug fixes and new functionality. The naming for these branches will include "-lts" (e.g. fpga-ofs-dev-5.10-lts), and the branch will be merged with the latest stable version on about a 2-week cadence. In order to identify and harvest the DFL driver patches from an lts branch, use the --first-parent option with "git log" to avoid expanding the merge commits associated with version updates. With the --first-parent option, each merge is represented with a single entry in the git log output.
+
 ### fpga-ofs-dev-5.8.0
 This is the current stable version of fpga-ofs-dev, rebased onto the 5.8.0 upstream kernel. This branch will only receive critical bug fixes. All new development can be found on the fpga-ofs-dev branch.
 
