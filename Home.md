@@ -70,6 +70,7 @@ If you are concerned about the size of the resulting package and binaries, you c
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-emif](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-emif)
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
+* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-secure](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-secure)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-pkvl)
 * [Documentation/ABI/testing/sysfs-bus-vfio-mdev](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-vfio-mdev)
 * [Documentation/ABI/testing/sysfs-bus-pci](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-pci)
