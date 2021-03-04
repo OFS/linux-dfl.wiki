@@ -6,7 +6,7 @@ Before you can build a kernel on your system, you will need to make sure that
 you have the necessary build packages. The necessary tools can be installed
 individually, or in some cases, by package group.
 
-This [page](https://www.kernel.org/doc/html/v5.8/process/changes.html) on [kernel.org](https://www.kernel.org/) gives an overview of the tool versions required to build a kernel. The list of tools is a superset of what you need. Of particular interest is the minimum gcc version which changed recently. One implication of this change is that the RHEL7/CentOS7 compiler cannot compile mainline kernels newer than version 5.7. The kernel build system will detect the old compiler and simply refuse to build. More recent OS distributions have newer compilers and should be able to build the latest kernels.
+This [page](https://www.kernel.org/doc/html/v5.8/process/changes.html) on [kernel.org](https://www.kernel.org/) gives an overview of the tool versions required to build a kernel. The list of tools is a superset of what you need. Of particular interest is the minimum gcc version. One implication of this change is that the stock RHEL7/CentOS7 compiler cannot compile mainline kernels newer than version 5.7. The kernel build system will detect the old compiler and simply refuse to build without installing a newer compiler (eg. [devtoolset-9](https://centos.pkgs.org/7/centos-sclo-rh-x86_64/devtoolset-9-toolchain-9.0-3.el7.x86_64.rpm.html)).
 
 Package names can vary by  distribution. The following links are provided as a reference for identifying the development packages that you need to build a kernel. You can ignore most of these content on these pages, but pay special attention to the preparation / prerequisite steps.
 
@@ -18,7 +18,7 @@ Package names can vary by  distribution. The following links are provided as a r
 
     git clone https://github.com/OPAE/linux-dfl.git
     cd linux-dfl
-    git checkout fpga-ofs-dev-5.8.0
+    git checkout fpga-ofs-dev-5.10-lts
 
 ## Configure the kernel
 Start with the configuration used by your existing kernel. In most cases, this file is available in /boot:
@@ -42,8 +42,7 @@ You may see some errors like this:
 
     symbol value 'm' invalid for CHELSIO_IPSEC_INLINE
 
-These indicates that the nature of the config has changed between the currently executing kernel and the kernel that you are building. The option "m" to build a kernel module is no longer a valid option, and the default behavior is to simply turn the option off.  However the option can likely be turned back on by setting it to 'y'. If you want to turn the option back on, you can change it to 'y' and re-run
-"make olddefconfig":
+These errors indicate that the nature of the config has changed between the currently executing kernel and the kernel that you are building. The option "m" for a particular kernel module is no longer a valid option, and the default behavior is to simply turn the option off.  However the option can likely be turned back on by setting it to 'y'. If you want to turn the option back on, you can change it to 'y' and re-run "make olddefconfig":
 
     echo 'CONFIG_CHELSIO_IPSEC_INLINE=y' >> .config
     make olddefconfig
@@ -64,7 +63,7 @@ Linux kernel builds take advantage of multiple processors to parallelize the bui
     sudo make -j `nproc` modules_install
     sudo make -j `nproc` install
 
-If you want to build a .rpm or .deb kernel package, then you can skip the last three commands and instead do one of the following:
+If you want to build a .rpm or .deb kernel package, then you can skip the previous three commands and instead do one of the following:
 
     rpm-pkg: Build both source and binary RPM kernel packages
     binrpm-pkg: Build only the binary kernel RPM package
