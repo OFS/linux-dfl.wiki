@@ -8,7 +8,7 @@ individually, or in some cases, by package group.
 
 This [page](https://www.kernel.org/doc/html/v5.8/process/changes.html) on [kernel.org](https://www.kernel.org/) gives an overview of the tool versions required to build a kernel. The list of tools is a superset of what you need. Of particular interest is the minimum gcc version. One implication of this change is that the stock RHEL7/CentOS7 compiler cannot compile mainline kernels newer than version 5.7. The kernel build system will detect the old compiler and simply refuse to build without installing a newer compiler (eg. [devtoolset-9](https://centos.pkgs.org/7/centos-sclo-rh-x86_64/devtoolset-9-toolchain-9.0-3.el7.x86_64.rpm.html)).
 
-Package names can vary by  distribution. The following links are provided as a reference for identifying the development packages that you need to build a kernel. You can ignore most of these content on these pages, but pay special attention to the preparation / prerequisite steps.
+Package names for the build tools can vary by  distribution. The following links are provided as a reference for identifying the development packages that you need to build a kernel. You can ignore most of these content on these pages, but pay special attention to the preparation / prerequisite steps.
 
 - [Ubuntu development packages](https://wiki.ubuntu.com/KernelTeam/GitKernelBuild)
 - [Fedora development packages](https://fedoraproject.org/wiki/BuildingUpstreamKernel)
