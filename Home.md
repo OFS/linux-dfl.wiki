@@ -12,7 +12,7 @@ The fpga-ofs-dev branch is provided as a service to Intel customers to facilitat
 
 Note that because fpga-ofs-dev sits on top fpga-upstream-dev, it is rebased every time fpga-upstream-dev changes. To facilitate comparison with previous versions of fpga-ofs-dev, older versions are archived with the date appended to the name (e.g. fpga-ofs-dev-2021-03-04)
 
-When advancing to a new kernel version, older versions of fpga-ofs-dev will be renamed to append the version number. Unlike the fpga-upstream-dev branches, saved versions of the fpga-ofs-dev branches will be based on the the *.0 kernel version. For example, when the 5.11-rc1 version of fpga-upstream-dev was saved aside as fpga-upstream-dev-5.11-rc1, fpga-ofs-dev was rebased onto kernel version 5.11.0, and was archived as fpga-ofs-dev-5.11.0.
+When advancing to a new kernel version, older versions of fpga-ofs-dev will be renamed to append the kernel version. Unlike the fpga-upstream-dev branches, saved versions of the fpga-ofs-dev branches will be based on the the *.0 kernel version. For example, when the 5.11-rc1 version of fpga-upstream-dev was saved aside as fpga-upstream-dev-5.11-rc1, fpga-ofs-dev was rebased onto kernel version 5.11.0, and was archived as fpga-ofs-dev-5.11.0.
 
 The most recent long term support (LTS) kernel will be maintained with both bug fixes and new functionality. The naming for these branches will include "-lts" (e.g. fpga-ofs-dev-5.10-lts).
 
@@ -38,6 +38,19 @@ The latest LTS branch will be merged with the latest stable kernel version on ab
     c7f2b81d6219 drivers: fpga: dfl: handle empty port list
     bcf34c12b61a drivers: fpga: dfl-pci: Add PCIE device ID for OFS
 
+In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. For example, you can get a complete listing of the DFL patches from the 5.10-lts kernel with this command:
+
+    $ git log --oneline --first-parent --no-merges v5.10.4..github/fpga-ofs-dev-5.10-lts
+    96c1297e8fa2 fpga: dfl: fix the kernel warning when release/assign ports for SRIOV
+    69b7f854e746 Revert "REVERTME: fpga: dfl: init needs_suppliers after disabling sriov"
+    d847e0bf1ef2 mfd: intel-m10-bmc: Handle d5005 fw handshake registers
+    45f184b3818b mfd: intel-m10-bmc: Fix n3000 telemetry address range
+    45981cde2097 fpga: m10bmc-sec: Add missing line-return to error message
+    a72e98b23173 fpga: m10bmc-sec: fix count parameter to regmap_bulk_write
+    ba400137b3da fpga: m10bmc-sec: fix rsu_check_complete criteria
+    1a719208550a fpga: sec-mgr: move sysfs security sub-directory
+
+Note that the port to the 5.10-lts kernel began with kernel version 5.10.4, as reflected in the above command.
 
 ## Kernel Configuration
 ### Config File
