@@ -36,6 +36,6 @@ The following command will create a subdirectory named _dfl_patches_ which conta
 The _--no_merges_ option in the above command filters out all of the merges associated with stable kernel version updates and results in a list of just the DFL driver patches.
 
 ## Cherry-pick driver patches to your kernel branch
-This command can be used to cherry-pick the DFL driver patches directly to a different kernel branch. You will likely encounter patch conflicts which will have to be resolved when applying these patches to a different kernel branch.
+The following command can be used to cherry-pick the DFL driver patches directly to a different kernel branch. You will likely encounter patch conflicts which will have to be resolved when applying these patches to a different kernel branch.
 
     git cherry-pick --first-parent --no-merges v5.10.4..fpga-ofs-dev-5.10-lts
