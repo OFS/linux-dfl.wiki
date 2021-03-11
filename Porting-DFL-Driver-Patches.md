@@ -12,8 +12,8 @@ The information here describes how to view and capture the working set of linux-
 
 ### Add a remote reference to the upstream linux repository for access to version tags
     cd linux-dfl
-    git remote add linux git://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git
-    git fetch -t linux
+    git remote add linux-stable git://git.kernel.org/pub/scm/linux/kernel/git/stable/linux-stable.git
+    git fetch -t linux-stable
 
 ### Check out the driver branch
     git checkout fpga-ofs-dev-5.10-lts
