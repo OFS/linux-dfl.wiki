@@ -27,7 +27,7 @@ Start with the configuration used by your existing kernel. In most cases, this f
 
 Append the configuration parameters required to enable the linux-dfl driver:
 
-    cat configs/n3000_d5005_defconfig >> .config
+    cat configs/dfl-config >> .config
 
 Customize the kernel version string to distinguish it as a DFL kernel, and to clearly reference the git source:
 
