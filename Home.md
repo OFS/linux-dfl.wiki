@@ -54,7 +54,7 @@ Note that the port to the 5.10-lts kernel began with kernel version 5.10.4, as r
 
 ## Kernel Configuration
 ### Config File
-The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/configs) directory at the top level of the kernel source tree. The [n3000_d5005_defconfig](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/n3000_d5005_defconfig) file contains the configuration parameters that are required to enable the features that are provided by the linux DFL driver. The [readme.txt](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/readme.txt) file in the same directory explains how to modify your current kernel configuration to incorporate these new parameters.
+The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/configs) directory at the top level of the kernel source tree. The [dfl-config](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/dfl-config) file contains the configuration parameters that are required to enable the features that are provided by the linux DFL driver. The [README](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/README) file in the same directory explains how to modify your current kernel configuration to incorporate these new parameters.
 
 The CONFIG_LOCALVERSION option can be used to modify the kernel version string to differentiate the kernel you build from a stock kernel build of the same base version. For example, if you use the following option when building a 5.8.0 kernel, the resulting kernel will have a version string of "5.8.0-dfl".
 
