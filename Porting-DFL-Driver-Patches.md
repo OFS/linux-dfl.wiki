@@ -47,6 +47,8 @@ The following changes should be considered optional, and may be applied or omitt
 
 Include this change to enable writing via debugfs to regmap registers. This change is potentially dangerous and is intended for development only and not recommended for production deployment.
 
+This patch was added, and then later reverted by default. If you want to include debugfs write support in your kernel, then revert or omit the revert patch in your kernel build.
+
 ### configs/*
 
 The configs directory was created as a way to document the configuration parameters that are introduced by the DFL driver. These files may be used as part of an automated build process to ensure that all of the necessary configuration parameters have been selected. However, these files will never be submitted to the upstream community and may be omitted from your driver port. There are several patches that manipulate these files, but they do not touch other files and can therefore be safely be removed.
