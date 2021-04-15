@@ -80,6 +80,10 @@ If you are concerned about the size of the resulting package and binaries, you c
     make INSTALL_MOD_STRIP=1 binrpm-pkg
 
 ## Documentation
+
+### Feature ID Registry
+* [Feature ID Assignments](https://github.com/OPAE/linux-dfl-feature-id/blob/master/dfl-feature-ids.rst)
+
 ### Framework Documentation
 
 * [Introduction to FPGA Frameworks](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/intro.rst)
