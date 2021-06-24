@@ -1,8 +1,8 @@
 The DFL driver makes extensive use of the regmap framework in the linux kernel.  The following are some examples of regmaps used by DFL drivers:
 
-* [SPI-Altera SPI master controller driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/fpga/dfl-spi-altera.c) 
+* [SPI-Altera SPI master controller driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/spi/spi-altera-dfl.c) 
 * [Stratix10 High Speed Serial Interface](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/drivers/net/ethernet/intel/s10hssi.c)
-* [Intel Max10 BMC](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/mfd/intel-m10-bmc.c)
+* [Intel Max10 BMC](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/mfd/intel-m10-bmc-spi.c)
 
 If the kernel is configured with CONFIG_DEBUG_FS enabled, a directory under /sys/kernel/debug/regmap will be created for each suitably configured regmap object that is created in the kernel.  The created directory will have the following file entries:
 
