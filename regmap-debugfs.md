@@ -11,7 +11,7 @@ If the kernel is configured with CONFIG_DEBUG_FS enabled, a directory under /sys
 * registers - the file used to read and write the actual registers associated with the regmap
 * access - an encoding of the various access permissions to each register
 
-At a minimum, a regmap created in the kernel must have a non-zero [max_register field in its configuration](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/fpga/dfl-spi-altera.c#L105).  Additionally [access tables](https://github.com/OPAE/linux-dfl/blob/45035a9ae1c102b48b8d62ee975f753ed8395cac/drivers/net/ethernet/intel/s10hssi.c#L453) can be provided to give a more detailed description of the regmap.
+At a minimum, a regmap created in the kernel must have a non-zero [max_register field in its configuration](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/drivers/spi/spi-altera-dfl.c#L101).  Additionally [access tables](https://github.com/OPAE/linux-dfl/blob/45035a9ae1c102b48b8d62ee975f753ed8395cac/drivers/net/ethernet/intel/s10hssi.c#L453) can be provided to give a more detailed description of the regmap.
 
 By default, the registers are read only, and one can read all the registers in the regmap by simply cat'ng the registers file.  However, cat'ng the registers file of a very large or very slow regmap can take a long time (e.g. cat'ng the Intel Max10 BMC regmap can take an hour).  The [regmap_debugfs](https://github.com/OPAE/opae-sdk/blob/master/python/opae.admin/opae/admin/tools/regmap_debugfs.py) python module can be used to more precisely and programmatically interact with large regmaps by providing API to read and write individual registers in a regmap.
 
