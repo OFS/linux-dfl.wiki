@@ -107,7 +107,7 @@ If you are concerned about the size of the resulting package and binaries, you c
 * [Documentation/ABI/testing/sysfs-class-fpga-region](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-region)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log)
-* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-secure](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-secure)
+* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update)
 * [Documentation/ABI/testing/sysfs-platform-dfl-fme](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-platform-dfl-fme)
 
 ### FPGA Regions
