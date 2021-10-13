@@ -105,7 +105,7 @@ If you are concerned about the size of the resulting package and binaries, you c
 * [Documentation/ABI/testing/sysfs-class-fpga-bridge](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-bridge)
 * [Documentation/ABI/testing/sysfs-class-fpga-manager](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-manager)
 * [Documentation/ABI/testing/sysfs-class-fpga-region](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-region)
-* [Documentation/ABI/testing/sysfs-class-fpga-sec-mgr](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-sec-mgr)
+* [Documentation/ABI/testing/sysfs-class-fpga-image-load](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-imagej-load)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-secure](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-secure)
