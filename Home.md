@@ -14,53 +14,47 @@ Note that because fpga-ofs-dev sits on top fpga-upstream-dev, it is rebased ever
 
 When advancing to a new kernel version, older versions of fpga-ofs-dev will be renamed to append the kernel version. Unlike the fpga-upstream-dev branches, saved versions of the fpga-ofs-dev branches will be based on the the *.0 kernel version. For example, when the 5.11-rc1 version of fpga-upstream-dev was saved aside as fpga-upstream-dev-5.11-rc1, fpga-ofs-dev was rebased onto kernel version 5.11.0, and was archived as fpga-ofs-dev-5.11.0.
 
-The most recent long term support (LTS) kernel will be maintained with both bug fixes and new functionality. The naming for these branches will include "-lts" (e.g. fpga-ofs-dev-5.10-lts).
+The most recent long term support (LTS) kernel will be maintained with both bug fixes and new functionality. The naming for these branches will include "-lts" (e.g. fpga-ofs-dev-5.15-lts).
 
-### fpga-ofs-dev-5.10-lts
-The fpga-ofs-dev-5.10-lts branch was created from the 5.10-rc1 version of fpga-ofs-dev at the time that fpga-ofs-dev transitioned to the 5.11.rc1 kernel. As such, the content of the DFL driver patches included on this branch may become stale with respect to the upstreaming version of the same patches over time. The most recent LTS branch will receive functionality updates and bug fixes in the form of additional patches until the next LTS upstream kernel has been released. LTS branches are **not** rebasing branches: they will maintain a consistent patch history.
+### fpga-ofs-dev-5.15-lts
+The fpga-ofs-dev-5.15-lts branch was created from the 5.15-rc1 version of fpga-ofs-dev at the time that fpga-ofs-dev transitioned to the 5.16.rc3 kernel. Additional patches will be applied to the LTS branch over time to maintain equivalent DFL driver code with the fpga-ofs-dev branch. This support will continue until the next LTS upstream kernel is releases, at which time support will shift to the new LTS kernel. LTS branches are **non**-rebasing branches: they will maintain a consistent patch history.
 
-The latest LTS branch will be merged with the latest stable kernel version on about a two week cadence. For example, at the time of this writing, the fpga-ofs-dev-5.10-lts branch is based on kernel version 5.10-19. The process of doing these merges introduces hundreds of new patches that can obscure the DFL driver patch history. In order to identify and harvest the DFL driver patches from an LTS branch, use the _--first-parent_ option of _git log_. With the _--first-parent_ option, each merge is represented with a single entry in the git log output, making it easier to track the DFL driver specific patches:
+The fpga-ofs-dev-5.15-lts branch will be merged with the latest stable version of the 5.15 kernel on about a two week cadence. The initial base kernel version for the fpga-ofs-dev-5.15-lts branch is 5.15.5. The process of doing these merges introduces hundreds of new patches that can obscure the DFL driver patch history. In order to identify and harvest the DFL driver patches from an LTS branch, use the _--first-parent_ option of _git log_. With the _--first-parent_ option, each merge is represented with a single entry in the git log output, making it easier to track the DFL driver specific patches:
 
-    $ git log --oneline --first-parent github/fpga-ofs-dev-5.10-lts
-    96c1297e8fa2 fpga: dfl: fix the kernel warning when release/assign ports for SRIOV
-    69b7f854e746 Revert "REVERTME: fpga: dfl: init needs_suppliers after disabling sriov"
-    **4fe7948e1af3 Merge stable kernel version 5.10.19**
-    d847e0bf1ef2 mfd: intel-m10-bmc: Handle d5005 fw handshake registers
-    45f184b3818b mfd: intel-m10-bmc: Fix n3000 telemetry address range
-    45981cde2097 fpga: m10bmc-sec: Add missing line-return to error message
-    a72e98b23173 fpga: m10bmc-sec: fix count parameter to regmap_bulk_write
-    ba400137b3da fpga: m10bmc-sec: fix rsu_check_complete criteria
-    1a719208550a fpga: sec-mgr: move sysfs security sub-directory
-    **467631253a98 Merge stable kernel version 5.10.16**
-    9a41bdd57ea0 fpga: dfl: Update the dfl emif driver support revision 1
-    a970418b023b fpga: dfl: Move DFH header register macros to linux/dfl.h
-    **72484e87d7a6 Merge stable kernel version 5.10.12**
-    c7f2b81d6219 drivers: fpga: dfl: handle empty port list
-    bcf34c12b61a drivers: fpga: dfl-pci: Add PCIE device ID for OFS
+    $ git log --oneline --first-parent github/fpga-ofs-dev-5.15-lts
+    164534e62fe3 fpga: stratix10-soc: Do not use ret uninitialized in s10_probe()
+    ee1f14cddd48 fpga: region: Use standard dev_release for class driver
+    c9f67f9c48f6 fpga: bridge: Use standard dev_release for class driver
+    5b29a1ac5c42 fpga: mgr: Use standard dev_release for class driver
+    58d951060e8d fpga: m10bmc-sec: Extend SDM cert error logging
+    70344438539d configs: DFL driver config options 
+    7cbc1ed27f50 fpga: dfl: add debug to failed partial reconfiguration
+    61bf02a014a7 fpga: dfl: iopll: Add sysfs node for feature revision
 
-In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. For example, you can get a complete listing of the DFL patches from the 5.10-lts kernel with this command:
+In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. For example, you can get a complete listing of the DFL patches from the 5.15-lts kernel with this command:
 
-    $ git log --oneline --first-parent --no-merges v5.10.4..github/fpga-ofs-dev-5.10-lts
-    96c1297e8fa2 fpga: dfl: fix the kernel warning when release/assign ports for SRIOV
-    69b7f854e746 Revert "REVERTME: fpga: dfl: init needs_suppliers after disabling sriov"
-    d847e0bf1ef2 mfd: intel-m10-bmc: Handle d5005 fw handshake registers
-    45f184b3818b mfd: intel-m10-bmc: Fix n3000 telemetry address range
-    45981cde2097 fpga: m10bmc-sec: Add missing line-return to error message
-    a72e98b23173 fpga: m10bmc-sec: fix count parameter to regmap_bulk_write
-    ba400137b3da fpga: m10bmc-sec: fix rsu_check_complete criteria
-    1a719208550a fpga: sec-mgr: move sysfs security sub-directory
+    $ git log --oneline --first-parent --no-merges v5.15.5..github/fpga-ofs-dev-5.15-lts
+    164534e62fe3 fpga: stratix10-soc: Do not use ret uninitialized in s10_probe()
+    ee1f14cddd48 fpga: region: Use standard dev_release for class driver
+    c9f67f9c48f6 fpga: bridge: Use standard dev_release for class driver
+    5b29a1ac5c42 fpga: mgr: Use standard dev_release for class driver
+    58d951060e8d fpga: m10bmc-sec: Extend SDM cert error logging
+    70344438539d configs: DFL driver config options
+    7cbc1ed27f50 fpga: dfl: add debug to failed partial reconfiguration
+    61bf02a014a7 fpga: dfl: iopll: Add sysfs node for feature revision
 
-Note that the port to the 5.10-lts kernel began with kernel version 5.10.4, as reflected in the above command.
+Note that the port to the 5.15-lts kernel began with kernel version 5.15.5, as reflected in the above command.
 
 ## Kernel Configuration
 ### Config File
 The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/configs) directory at the top level of the kernel source tree. The [dfl-config](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/dfl-config) file contains the configuration parameters that are required to enable the features that are provided by the linux DFL driver. The [README](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/README) file in the same directory explains how to modify your current kernel configuration to incorporate these new parameters.
 
-The CONFIG_LOCALVERSION option can be used to modify the kernel version string to differentiate the kernel you build from a stock kernel build of the same base version. For example, if you use the following option when building a 5.8.0 kernel, the resulting kernel will have a version string of "5.8.0-dfl".
+The CONFIG_LOCALVERSION option can be used to modify the kernel version string to differentiate the kernel you build from a stock kernel build of the same base version. For example, if you use the following option when building a 5.15.5 kernel, the resulting kernel will have a version string of "5.15.5-dfl".
 
     CONFIG_LOCALVERSION="-dfl"
 
-**Note:** If you are starting with a kernel configuration file from a significantly different kernel version (e.g. 3.14 vs 5.7), then you may see warning messages associated with configuration parameters that have changed or been removed between kernel versions. Be sure to evaluate any warning messages to determine if additional configuration changes are required to maintain your desired set of features.
+**Note:** If you are starting with a kernel configuration file from a significantly different kernel version (e.g. 3.14 vs 5.15), then you may see warning messages associated with configuration parameters that have changed or been removed between kernel versions. Be sure to evaluate any warning messages to determine if additional configuration changes are required to maintain your desired set of features.
+
 ### Kernel Command Line
 To use SRIOV and pass a VF to a virtual machine, you must add **intel_iommu=on** to the kernel command line.
 
