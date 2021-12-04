@@ -18,7 +18,7 @@ Package names for the build tools can vary by  distribution. The following links
 
     git clone https://github.com/OPAE/linux-dfl.git
     cd linux-dfl
-    git checkout fpga-ofs-dev-5.10-lts
+    git checkout fpga-ofs-dev-5.15-lts
 
 ## Configure the kernel
 Start with the configuration used by your existing kernel. In most cases, this file is available in /boot:
