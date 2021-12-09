@@ -38,7 +38,7 @@ The _--no_merges_ option in the above command filters out all of the merges asso
 ## Cherry-pick driver patches to your kernel branch
 The following command can be used to cherry-pick the DFL driver patches directly to a different kernel branch. You will likely encounter patch conflicts which will have to be resolved when applying these patches to a different kernel branch.
 
-    git cherry-pick --first-parent --no-merges v5.15.5..origin/fpga-ofs-dev-5.15-lts
+    git cherry-pick --first-parent --no-merges v5.15.5..fpga-ofs-dev-5.15-lts
 
 ## Optional commits
 The following changes should be considered optional, and may be applied or omitted at your discretion.
