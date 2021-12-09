@@ -21,19 +21,19 @@ The fpga-ofs-dev-5.15-lts branch was created from the 5.15-rc1 version of fpga-o
 
 The fpga-ofs-dev-5.15-lts branch will be merged with the latest stable version of the 5.15 kernel on about a two week cadence. The initial base kernel version for the fpga-ofs-dev-5.15-lts branch is 5.15.5. The process of doing these merges introduces hundreds of new patches that can obscure the DFL driver patch history. In order to identify and harvest the DFL driver patches from an LTS branch, use the _--first-parent_ option of _git log_. With the _--first-parent_ option, each merge is represented with a single entry in the git log output, making it easier to track the DFL driver specific patches:
 
-    $ git log --oneline --first-parent github/fpga-ofs-dev-5.15-lts
+    $ git log --oneline --first-parent origin/fpga-ofs-dev-5.15-lts
+    ec2a46c7dd21 Merge stable kernel version v5.15.6
     164534e62fe3 fpga: stratix10-soc: Do not use ret uninitialized in s10_probe()
     ee1f14cddd48 fpga: region: Use standard dev_release for class driver
     c9f67f9c48f6 fpga: bridge: Use standard dev_release for class driver
     5b29a1ac5c42 fpga: mgr: Use standard dev_release for class driver
     58d951060e8d fpga: m10bmc-sec: Extend SDM cert error logging
-    70344438539d configs: DFL driver config options 
+    70344438539d configs: DFL driver config options
     7cbc1ed27f50 fpga: dfl: add debug to failed partial reconfiguration
-    61bf02a014a7 fpga: dfl: iopll: Add sysfs node for feature revision
 
 In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. For example, you can get a complete listing of the DFL patches from the 5.15-lts kernel with this command:
 
-    $ git log --oneline --first-parent --no-merges v5.15.5..github/fpga-ofs-dev-5.15-lts
+    $ git log --oneline --first-parent --no-merges v5.15.5..origin/fpga-ofs-dev-5.15-lts
     164534e62fe3 fpga: stratix10-soc: Do not use ret uninitialized in s10_probe()
     ee1f14cddd48 fpga: region: Use standard dev_release for class driver
     c9f67f9c48f6 fpga: bridge: Use standard dev_release for class driver
