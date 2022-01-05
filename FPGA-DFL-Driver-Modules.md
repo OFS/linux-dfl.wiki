@@ -39,7 +39,7 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 **fpga-bridge.ko** - _Upstream_
 > FPGA Bridge Framework: Supports bridges connected between host processors and FPGAs or between FPGAs.
 
-**fpga-image-load.ko** - _NOT Upstream_
+**fpga-image-load.ko** - _Yet to be upstreamed_
 > FPGA Image Load Framework: The FPGA Image Load framework presents a common user API for uploading an image file to an FPGA device. The image file is expected to be self- describing. It is up to the lower level device driver and/or the device itself to authenticate and disposition the image data.
 
 **fpga-mgr.ko** - _Upstream_
@@ -51,43 +51,43 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 **intel-m10-bmc.ko** - _Upstream (with SPI interface)_
 > Intel MAX 10 Board Management Controller: Core code support for the Intel MAX 10 board management controller.  This driver provides common support for accessing the device, additional drivers must be enabled in order to use the functionality of the device.
 
-**intel-m10-bmc-pmci.ko** - _NOT Upstream_
+**intel-m10-bmc-pmci.ko** - _Yet to be upstreamed_
 > Intel MAX 10 Board Management Controller with PMCI: SPI- connected version of BMC driver.
 
-**intel-m10-bmc-spi.ko** - _NOT Upstream_
+**intel-m10-bmc-spi.ko** - _Yet to be upstreamed_
 > Intel MAX 10 Board Management Controller with SPI: PMCI version of BMC driver.
 
-**intel-m10-bmc-log.ko** - _NOT Upstream_
+**intel-m10-bmc-log.ko** - _Yet to be upstreamed_
 > Intel MAX 10 Board Management Controller Log Driver: Support for the Intel MAX 10 board management controller log in FLASH.
 
 **intel-m10-bmc-hwmon.ko** - _Upstream_
 > Intel MAX10 BMC Hardware Monitoring: This driver provides support for the hardware monitoring functionality on Intel MAX10 BMC chip that is used on Intel FPGA PCIe Acceleration Cards (PAC). Its sensors monitor various telemetry data of different components on the card, e.g. board temperature, FPGA core temperature/voltage/current.
 
-**intel-m10-bmc-sec-update.ko** - _NOT Upstream_
+**intel-m10-bmc-sec-update.ko** - _Yet to be upstreamed_
 > Intel MAX10 BMC Secure Update driver: Secure update support for the Intel MAX10 board management controller. This is a subdriver of the Intel MAX10 board management controller (BMC) and provides support for secure updates for the BMC image, the FPGA image, the Root Entry Hashes, etc.
 
-**intel-s10-phy.ko** - _NOT Upstream_
+**intel-s10-phy.ko** - _Legacy design; will not be submitted upstream_
 > Intel HSSI configurable ethernet phy driver: This is the Intel HSSI configurable ethernet phy driver. It provides the ability to view and change some of the transceiver tuner parameters for a QSFP interface.
 
-**n5010-hssi.ko** - _NOT Upstream_
+**n5010-hssi.ko** - _Not considered upstreamable_
 > Control Plane Driver for Silicom PAC N5010 HSSI: This driver provides control plane support for the Silicom N5010 Programmable Acceleration Card. This driver adds network interfaces for the line-side QFSP modules, supporting various control/status operations.
 
 **n5010-phy.ko** - _NOT Upstream_
 > Fixed Phy Driver for Silicom PAC N5010: The n5010 card consists of a primary FPGA running the network controller, and a side-fpga running the board management controller (bmc). This driver reads status bits and controls link LEDs via the bmc.
 
-**ptp_dfl_tod.ko** - _NOT Upstream_
+**ptp_dfl_tod.ko** - _Yet to be upstreamed_
 > The FPGA DFL driver for the Intel ToD slave device. The Intel FPGA ToD IP is exposed as PTP Hardware Clock (PHC) device to the Linux PTP stack to synchronize the system clock to its ToD information using phc2sys utility of the Linux PTP stack.
 
-**qsfp-mem.ko** - _NOT Upstream_
+**qsfp-mem.ko** - _Legacy design; will not be submitted upstream_
 > Memory based QSFP support: Adds support for a QSFP controller that shadows the QSFP module's memory pages in memory.
 
-**regmap-indirect-register.ko** - _NOT Upstream_
+**regmap-indirect-register.ko** - _Yet to be upstreamed_
 > Support for generic indirect-register mechanism for accessing IP register space.
 
 **regmap-spi-avmm.ko** - _Upstream_
 > Register map access API - SPI AVMM support: This driver implements the regmap operations for a generic SPI master to access the registers of the spi slave chip which has an Avalon bus in it.
 
-**s10hssi.ko** - _NOT Upstream_
+**s10hssi.ko** - _Not considered upstreamable_
 > Control Plane Driver for Stratix 10 HSSI: This driver provides control plane support for a Stratix 10 High Speed Serial Interface. The Stratix 10 High Speed Serial Interface provides a data path between the FPGA and the external QSFP interfaces.  This data path does not involve packets transferred between host memory and the fpga.  As such a very limited set of networking functionality is provided.
 
 **spi-altera-core.ko** - _Upstream_
