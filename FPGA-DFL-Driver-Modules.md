@@ -72,7 +72,7 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 **n5010-hssi.ko** - _Not considered upstreamable_
 > Control Plane Driver for Silicom PAC N5010 HSSI: This driver provides control plane support for the Silicom N5010 Programmable Acceleration Card. This driver adds network interfaces for the line-side QFSP modules, supporting various control/status operations.
 
-**n5010-phy.ko** - _Not considered upstreamable_
+**n5010-phy.ko** - _Legacy design; will not be submitted upstream_
 > Fixed Phy Driver for Silicom PAC N5010: The n5010 card consists of a primary FPGA running the network controller, and a side-fpga running the board management controller (bmc). This driver reads status bits and controls link LEDs via the bmc.
 
 **ptp_dfl_tod.ko** - _Yet to be upstreamed_
