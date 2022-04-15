@@ -76,7 +76,7 @@ If you are concerned about the size of the resulting package and binaries, you c
 ## Documentation
 
 ### DFL Feature ID Registry
-* [DFL Feature ID Assignments](https://github.com/OPAE/linux-dfl-feature-id/blob/master/dfl-feature-ids.rst)
+* [DFL Feature ID Assignments](https://github.com/OPAE/dfl-feature-id/blob/master/dfl-feature-ids.rst)
 
 ### Framework Documentation
 
