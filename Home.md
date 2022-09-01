@@ -87,7 +87,6 @@ If you are concerned about the size of the resulting package and binaries, you c
 * [In-kernel API for FPGA Programming](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-programming.rst)
 * [FPGA Device Feature List (DFL) Framework](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl.rst)
 * [N3000 Nios Private Feature Driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl-n3000-nios.rst)
-* [FPGA Image Load Framework](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/fpga-image-load.rst)
 
 
 ### Sysfs Files
@@ -96,6 +95,7 @@ If you are concerned about the size of the resulting package and binaries, you c
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll)
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios)
 * [Documentation/ABI/testing/sysfs-bus-pci](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-pci)
+* [Documentation/ABI/testing/sysfs-class-firmware](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-firmware)
 * [Documentation/ABI/testing/sysfs-class-fpga-bridge](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-bridge)
 * [Documentation/ABI/testing/sysfs-class-fpga-manager](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-manager)
 * [Documentation/ABI/testing/sysfs-class-fpga-region](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-region)
