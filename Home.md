@@ -8,7 +8,7 @@ The Linux DFL driver provides support for FPGA devices that are designed to supp
 The fpga-upstream-dev branch consists of patches that Intel is currently in the process of submitting to the upstream linux kernel. Consistent with the upstreaming process, this branch will be rebased for each new version of the mainline linux kernel. The current convention is to rebase these patches onto the latest *-rc1 kernel. The first version of the fpga-upstream-dev branch is based on 5.7-rc1. When advancing to a new version, older versions will be renamed to append the version number (e.g. fpga-upstream-dev-5.7-rc1) and will be kept around as a reference. Note that in some cases, for technical reasons, rc1 may be skipped in favor of rc2 or rc3, etc. For example, when moving to the 5.16 kernel, 5.16-rc3 was selected as the base kernel.
 
 ### fpga-ofs-dev
-The fpga-ofs-dev branch is provided as a service to Intel customers to facilitate their driver development for Intel FPGA based products. This branch consists of a set of patches on top of the fpga-upstream-dev branch. Most of these additional patches will eventually be submitted upstream, but should be considered "not fully baked". They will likely be refined or replaced before they are moved into fpga-upstream-dev and eventually submitted to the upstream linux community.
+The fpga-ofs-dev branch serves as a staging branch for patches that are being prepared for submission to the linux kernel. This branch consists of a set of patches on top of the fpga-upstream-dev branch. Most of these additional patches will eventually be submitted upstream, but should be considered "not fully baked". They will likely be refined or replaced before they are moved into fpga-upstream-dev and eventually submitted to the upstream linux community.
 
 Note that because fpga-ofs-dev sits on top fpga-upstream-dev, it is rebased every time fpga-upstream-dev changes. To facilitate comparison with previous versions of fpga-ofs-dev, older versions are archived with the date appended to the name (e.g. fpga-ofs-dev-2021-03-04)
 
@@ -17,9 +17,9 @@ When advancing to a new kernel version, older versions of fpga-ofs-dev will be r
 The most recent long term support (LTS) kernel will be maintained with both bug fixes and new functionality. The naming for these branches will include "-lts" (e.g. fpga-ofs-dev-5.15-lts).
 
 ### fpga-ofs-dev-5.15-lts
-The fpga-ofs-dev-5.15-lts branch was created from the 5.15-rc1 version of fpga-ofs-dev at the time that fpga-ofs-dev transitioned to the 5.16.rc3 kernel. Additional patches will be applied to the LTS branch over time to maintain equivalent DFL driver code with the fpga-ofs-dev branch. This support will continue until the next LTS upstream kernel is releases, at which time support will shift to the new LTS kernel. LTS branches are **non**-rebasing branches: they will maintain a consistent patch history.
+The fpga-ofs-dev-5.15-lts branch is provided as a service to Intel customers who are developing products based on Intel FPGAs. Patches will be applied to the LTS branch over time to maintain equivalent DFL driver code with the fpga-ofs-dev branch. This support will continue until the next LTS upstream kernel is releases, at which time support will shift to the new LTS kernel. LTS branches are **non**-rebasing branches: they will maintain a consistent patch history.
 
-The fpga-ofs-dev-5.15-lts branch will be merged with the latest stable version of the 5.15 kernel on about a two week cadence. The initial base kernel version for the fpga-ofs-dev-5.15-lts branch is 5.15.5. The process of doing these merges introduces hundreds of new patches that can obscure the DFL driver patch history. In order to identify and harvest the DFL driver patches from an LTS branch, use the _--first-parent_ option of _git log_. With the _--first-parent_ option, each merge is represented with a single entry in the git log output, making it easier to track the DFL driver specific patches:
+The fpga-ofs-dev-5.15-lts branch will be merged with the latest stable version of the 5.15 kernel on about a two week cadence. The initial base kernel version for the fpga-ofs-dev-5.15-lts branch was 5.15.5. The process of doing these merges introduces hundreds of new patches that can obscure the DFL driver patch history. In order to identify and harvest the DFL driver patches from an LTS branch, use the _--first-parent_ option of _git log_. With the _--first-parent_ option, each merge is represented with a single entry in the git log output, making it easier to track the DFL driver specific patches:
 
     $ git log --oneline --first-parent origin/fpga-ofs-dev-5.15-lts
     ec2a46c7dd21 Merge stable kernel version v5.15.6
@@ -31,7 +31,7 @@ The fpga-ofs-dev-5.15-lts branch will be merged with the latest stable version o
     70344438539d configs: DFL driver config options
     7cbc1ed27f50 fpga: dfl: add debug to failed partial reconfiguration
 
-In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. For example, you can get a complete listing of the DFL patches from the 5.15-lts kernel with this command:
+In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. You can get a complete listing of the DFL patches from the 5.15-lts kernel with this command:
 
     $ git log --oneline --first-parent --no-merges v5.15.5..origin/fpga-ofs-dev-5.15-lts
     164534e62fe3 fpga: stratix10-soc: Do not use ret uninitialized in s10_probe()
