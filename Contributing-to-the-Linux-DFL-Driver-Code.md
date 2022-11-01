@@ -10,7 +10,7 @@ the linux-dfl project:
 
 1) You are submitting a bug fix to code that is not accepted upstream
 2) You are submitting new features that are dependent on code that has not been
-accepted upstream and therefore cannot upstream the changes yet.
+accepted upstream and therefore you cannot upstream the changes yet.
 3) You are working to submit new features upstream, but it would be a significant
 help for you to have the changes in linux-dfl now.
 
