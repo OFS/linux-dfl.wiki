@@ -84,34 +84,34 @@ If you are concerned about the size of the resulting package and binaries, you c
 
 ### Framework Documentation
 
-* [Introduction to FPGA Frameworks](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/intro.rst)
-* [FPGA Bridge](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-bridge.rst)
-* [FPGA Region](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-region.rst)
-* [FPGA Manager](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-mgr.rst)
-* [In-kernel API for FPGA Programming](https://github.com/torvalds/linux/blob/master/Documentation/driver-api/fpga/fpga-programming.rst)
-* [FPGA Device Feature List (DFL) Framework](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl.rst)
-* [N3000 Nios Private Feature Driver](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl-n3000-nios.rst)
+* [Introduction to FPGA Frameworks](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/driver-api/fpga/intro.rst)
+* [FPGA Bridge](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/driver-api/fpga/fpga-bridge.rst)
+* [FPGA Region](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/driver-api/fpga/fpga-region.rst)
+* [FPGA Manager](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/driver-api/fpga/fpga-mgr.rst)
+* [In-kernel API for FPGA Programming](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/driver-api/fpga/fpga-programming.rst)
+* [FPGA Device Feature List (DFL) Framework](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl.rst)
+* [N3000 Nios Private Feature Driver](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/fpga/dfl-n3000-nios.rst)
 
 
 ### Sysfs Files
-* [Documentation/ABI/testing/sysfs-bus-dfl](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl)
-* [Documentation/ABI/testing/sysfs-bus-dfl-devices-emif](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-emif)
-* [Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll)
-* [Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios)
-* [Documentation/ABI/testing/sysfs-bus-pci](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-pci)
-* [Documentation/ABI/testing/sysfs-class-firmware](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-firmware)
-* [Documentation/ABI/testing/sysfs-class-fpga-bridge](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-bridge)
-* [Documentation/ABI/testing/sysfs-class-fpga-manager](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-manager)
-* [Documentation/ABI/testing/sysfs-class-fpga-region](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-region)
-* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
-* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log)
-* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update)
-* [Documentation/ABI/testing/sysfs-platform-dfl-fme](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-platform-dfl-fme)
-* [Documentation/ABI/testing/sysfs-ptp](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-ptp)
+* [Documentation/ABI/testing/sysfs-bus-dfl](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl)
+* [Documentation/ABI/testing/sysfs-bus-dfl-devices-emif](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-emif)
+* [Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll)
+* [Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios)
+* [Documentation/ABI/testing/sysfs-bus-pci](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-pci)
+* [Documentation/ABI/testing/sysfs-class-firmware](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-firmware)
+* [Documentation/ABI/testing/sysfs-class-fpga-bridge](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-bridge)
+* [Documentation/ABI/testing/sysfs-class-fpga-manager](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-manager)
+* [Documentation/ABI/testing/sysfs-class-fpga-region](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-fpga-region)
+* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
+* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log)
+* [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update)
+* [Documentation/ABI/testing/sysfs-platform-dfl-fme](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-platform-dfl-fme)
+* [Documentation/ABI/testing/sysfs-ptp](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-ptp)
 
 ### FPGA Regions
 
 DFL devices do not use *device tree*, but the following device tree documentation provides a lot of useful information about FPGA regions and bridges.
 
-* [FPGA Region Device Tree Binding](https://github.com/torvalds/linux/blob/master/Documentation/devicetree/bindings/fpga/fpga-region.txt)
+* [FPGA Region Device Tree Binding](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/devicetree/bindings/fpga/fpga-region.txt)
 
