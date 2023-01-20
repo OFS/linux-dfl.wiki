@@ -105,6 +105,7 @@ If you are concerned about the size of the resulting package and binaries, you c
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-log)
 * [Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-intel-m10-bmc-sec-update)
+* [Documentation/ABI/testing/sysfs-driver-qsfp-mem](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-driver-qsfp-mem)
 * [Documentation/ABI/testing/sysfs-platform-dfl-fme](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-platform-dfl-fme)
 * [Documentation/ABI/testing/sysfs-ptp](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-ptp)
 
