@@ -96,7 +96,6 @@ If you are concerned about the size of the resulting package and binaries, you c
 ### Sysfs Files
 * [Documentation/ABI/testing/sysfs-bus-dfl](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl)
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-emif](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-emif)
-* [Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-intel-s10-iopll)
 * [Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-dfl-devices-n3000-nios)
 * [Documentation/ABI/testing/sysfs-bus-pci](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-bus-pci)
 * [Documentation/ABI/testing/sysfs-class-firmware](https://github.com/OFS/linux-dfl/blob/fpga-ofs-dev/Documentation/ABI/testing/sysfs-class-firmware)
