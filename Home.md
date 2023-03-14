@@ -60,7 +60,7 @@ The CONFIG_LOCALVERSION option can be used to modify the kernel version string t
 
     CONFIG_LOCALVERSION="-dfl"
 
-**Note:** If you are starting with a kernel configuration file from a significantly different kernel version (e.g. 3.14 vs 5.15), then you may see warning messages associated with configuration parameters that have changed or been removed between kernel versions. Be sure to evaluate any warning messages to determine if additional configuration changes are required to maintain your desired set of features.
+**Note:** If you are starting with a kernel configuration file from a significantly different kernel version (e.g. 3.14 vs 6.1), then you may see warning messages associated with configuration parameters that have changed or been removed between kernel versions. Be sure to evaluate any warning messages to determine if additional configuration changes are required to maintain your desired set of features.
 
 ### Kernel Command Line
 To use SRIOV and pass a VF to a virtual machine, you must add **intel_iommu=on** to the kernel command line.
