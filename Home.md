@@ -23,7 +23,7 @@ The most recent long term support (LTS) kernel will be maintained with both bug 
 ### fpga-ofs-dev-6.1-lts
 The fpga-ofs-dev-6.1-lts branch is provided as a service to Intel customers who are developing products based on Intel FPGAs. Patches will be applied to the LTS branch over time to maintain equivalent DFL driver code with the fpga-ofs-dev branch. This support will continue until the next LTS upstream kernel is releases, at which time support will shift to the new LTS kernel. LTS branches are **non**-rebasing branches: they will maintain a consistent commit history.
 
-The fpga-ofs-dev-6.1-lts branch will be merged with the latest stable version of the 6.1 kernel on about a two week cadence. The initial base kernel version for the fpga-ofs-dev-6.1-lts branch was 6.1.10. The process of doing these merges introduces hundreds of new commits that can obscure the DFL driver commit history. In order to identify and harvest the DFL driver patches from an LTS branch, use the _--first-parent_ option of _git log_. With the _--first-parent_ option, each merge is represented with a single entry in the git log output, making it easier to track the DFL driver specific patches:
+The initial base kernel version for the fpga-ofs-dev-6.1-lts branch was 6.1.10. The fpga-ofs-dev-6.1-lts branch will be merged with the latest stable version of the 6.1 kernel on about a two week cadence. The process of doing these merges introduces hundreds of new commits that can obscure the DFL driver commit history. In order to identify and harvest the DFL driver patches from an LTS branch, use the _--first-parent_ option of _git log_. With the _--first-parent_ option, each merge is represented with a single entry in the git log output, making it easier to track the DFL driver specific patches:
 
     $ git log --oneline --first-parent origin/fpga-ofs-dev-6.1-lts
     84322b58059e spi: spi-altera-platform: switch to use modern name
@@ -37,7 +37,7 @@ The fpga-ofs-dev-6.1-lts branch will be merged with the latest stable version of
     9eeff0471e82 Merge stable kernel version v6.1.12
 
 
-In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. You can get a complete listing of the DFL patches from the 6.1-lts kernel with this command:
+In order to filter out the stable kernel updates completely, add the _--no-merges_ option to the command line. You can get a complete listing of the DFL commits from the 6.1-lts kernel with this command:
 
     $ git log --oneline --first-parent --no-merges v6.1.10..origin/fpga-ofs-dev-6.1-lts
     84322b58059e spi: spi-altera-platform: switch to use modern name
@@ -56,7 +56,7 @@ Note that the port to the 6.1-lts kernel began with kernel version 6.1.10, as re
 ### Config File
 The fpga-ofs-dev* branches each contain a [configs](https://github.com/OPAE/linux-dfl/tree/fpga-ofs-dev/configs) directory at the top level of the kernel source tree. The [dfl-config](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/dfl-config) file contains the configuration parameters that are required to enable the features that are provided by the linux DFL driver. The [README](https://github.com/OPAE/linux-dfl/blob/fpga-ofs-dev/configs/README) file in the same directory explains how to modify your current kernel configuration to incorporate these new parameters.
 
-The CONFIG_LOCALVERSION option can be used to modify the kernel version string to differentiate the kernel you build from a stock kernel build of the same base version. For example, if you use the following option when building a 6.1 kernel, the resulting kernel will have a version string like "6.1.15-dfl".
+The CONFIG_LOCALVERSION option can be used to modify the kernel version string to differentiate the kernel you build from a stock kernel build of the same base version. For example, if you use the following option when building a 6.1 kernel, the resulting kernel will have a version string like "6.1.15-dfl", with the version numbers representing the latest merged version of the stable kernel.
 
     CONFIG_LOCALVERSION="-dfl"
 
