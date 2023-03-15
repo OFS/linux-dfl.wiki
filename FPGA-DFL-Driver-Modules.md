@@ -1,5 +1,5 @@
 # FPGA Driver Modules
-The following driver modules are integral to support for an FPGA DFL Card solution.\
+The following driver modules are integral to support for an FPGA DFL Card solution.
 
 ## Driver Module List
 
@@ -26,9 +26,6 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 
 **dfl-hssi.ko** - _Legacy design; will not be submitted upstream_
 > FPGA DFL HSSI Driver: This is the HSSI Ethernet driver for the Intel Stratix 10 FPGA. This driver provides the ability to view and change some of the transceiver tuning parameters.
-
-**dfl-intel-s10-iopll.ko** - _To be reimplemented in userspace using uio-dfl_
-> The FPGA DFL driver for the Intel S10 IOPLL device provides a configurable clock that can be used to drive RTL logic in the Partial Reconfiguration (PR) region of an FPGA.  The clock speed can be configured dynamically from user space.  Select this option to support a configurable user clock in FPGA PR regions.
 
 **dfl-n3000-nios.ko** - _Upstream_
 > FPGA DFL NIOS Driver for Intel PAC N3000: This is the driver for the N3000 Nios private feature on Intel PAC (Programmable Acceleration Card) N3000. It communicates with the embedded Nios processor to configure the retimers on the card. It also instantiates the SPI master (spi-altera) for the card's BMC (Board Management Controller).
