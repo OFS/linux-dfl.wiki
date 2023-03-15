@@ -103,4 +103,4 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 > Generic DFL driver for Userspace I/O devices. It is useful to provide direct access to DFL devices from userspace.  A sample userspace application using this driver is available for download in a git repository: git clone https://github.com/OPAE/opae-sdk.git It can be found at: opae-sdk/tools/libopaeuio/
 
 **8250_dfl.ko** - _Upstream_
-> DFL bus driver for the Altera 16550 implementation of the UART
+> DFL driver for the Altera 16550 implementation of the UART
