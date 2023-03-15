@@ -42,14 +42,14 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 **fpga-region.ko** - _Upstream_
 > FPGA Region: FPGA Region common code.  An FPGA Region controls an FPGA Manager and the FPGA Bridges associated with either a reconfigurable region of an FPGA or a whole FPGA.
 
-**intel-m10-bmc.ko** - _Upstream (with SPI interface)_
+**intel-m10-bmc-core.ko** - _Upstream_
 > Intel MAX 10 Board Management Controller: Core code support for the Intel MAX 10 board management controller.  This driver provides common support for accessing the device, additional drivers must be enabled in order to use the functionality of the device.
 
-**intel-m10-bmc-pmci.ko** - _Yet to be upstreamed_
-> Intel MAX 10 Board Management Controller with PMCI: SPI- connected version of BMC driver.
+**intel-m10-bmc-pmci.ko** - _Upstream_
+> Intel MAX 10 Board Management Controller with PMCI: PMCI- connected version of BMC driver.
 
-**intel-m10-bmc-spi.ko** - _Yet to be upstreamed_
-> Intel MAX 10 Board Management Controller with SPI: PMCI version of BMC driver.
+**intel-m10-bmc-spi.ko** - _Upstream_
+> Intel MAX 10 Board Management Controller with SPI: SPI version of BMC driver.
 
 **intel-m10-bmc-log.ko** - _Yet to be upstreamed_
 > Intel MAX 10 Board Management Controller Log Driver: Support for the Intel MAX 10 board management controller log in FLASH.
