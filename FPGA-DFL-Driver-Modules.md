@@ -36,9 +36,6 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 **fpga-bridge.ko** - _Upstream_
 > FPGA Bridge Framework: Supports bridges connected between host processors and FPGAs or between FPGAs.
 
-**fpga-image-load.ko** - _Yet to be upstreamed_
-> FPGA Image Load Framework: The FPGA Image Load framework presents a common user API for uploading an image file to an FPGA device. The image file is expected to be self- describing. It is up to the lower level device driver and/or the device itself to authenticate and disposition the image data.
-
 **fpga-mgr.ko** - _Upstream_
 > FPGA Configuration Framework: Provides support for configuring FPGAs from the kernel.  The FPGA framework adds an FPGA manager class and FPGA manager drivers.
 
