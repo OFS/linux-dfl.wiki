@@ -82,7 +82,7 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 > Memory based QSFP support: Adds the core driver code for a QSFP controller that shadows the QSFP module's memory pages in memory. This code is leveraged for both the DFL and platform versions of the qsfp-mem driver.
 
 **regmap-indirect-register.ko** - _Yet to be upstreamed_
-> Support for generic indirect-register mechanism for accessing IP register space.
+> Support for a generic indirect-register mechanism for accessing IP register space. Note that a version of this code is currently embedded in the intel-m10-bmc-pmci driver which has been accepted upstream. We intend to switch over to this implementation after additional drivers are accepted upstream that use the same indirect register access mechanism.
 
 **regmap-spi-avmm.ko** - _Upstream_
 > Register map access API - SPI AVMM support: This driver implements the regmap operations for a generic SPI master to access the registers of the spi slave chip which has an Avalon bus in it.
@@ -100,4 +100,7 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 > DFL bus driver for Altera SPI Controller: This is a Device Feature List (DFL) bus driver for the Altera SPI master controller.  The SPI master is connected to a SPI slave to Avalon bridge in a Intel MAX BMC.
 
 **uio-dfl.ko** - _Upstream_
-> Generic DFL (Device Feature List) driver for Userspace I/O devices. It is useful to provide direct access to DFL devices from userspace.  A sample userspace application using this driver is available for download in a git repository: git clone https://github.com/OPAE/opae-sdk.git It can be found at: opae-sdk/tools/libopaeuio/
+> Generic DFL driver for Userspace I/O devices. It is useful to provide direct access to DFL devices from userspace.  A sample userspace application using this driver is available for download in a git repository: git clone https://github.com/OPAE/opae-sdk.git It can be found at: opae-sdk/tools/libopaeuio/
+
+**8250_dfl.ko** - _Upstream_
+> DFL bus driver for the Altera 16550 implementation of the UART
