@@ -57,7 +57,7 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 **intel-m10-bmc-hwmon.ko** - _Upstream_
 > Intel MAX10 BMC Hardware Monitoring: This driver provides support for the hardware monitoring functionality on Intel MAX10 BMC chip that is used on Intel FPGA PCIe Acceleration Cards (PAC). Its sensors monitor various telemetry data of different components on the card, e.g. board temperature, FPGA core temperature/voltage/current.
 
-**intel-m10-bmc-sec-update.ko** - _Yet to be upstreamed_
+**intel-m10-bmc-sec-update.ko** - _Upstream_
 > Intel MAX10 BMC Secure Update driver: Secure update support for the Intel MAX10 board management controller. This is a subdriver of the Intel MAX10 board management controller (BMC) and provides support for secure updates for the BMC image, the FPGA image, the Root Entry Hashes, etc.
 
 **intel-s10-phy.ko** - _Legacy design; will not be submitted upstream_
