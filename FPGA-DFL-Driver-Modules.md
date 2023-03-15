@@ -72,8 +72,14 @@ The following driver modules are integral to support for an FPGA DFL Card soluti
 **ptp_dfl_tod.ko** - _Yet to be upstreamed_
 > The FPGA DFL driver for the Intel ToD slave device. The Intel FPGA ToD IP is exposed as PTP Hardware Clock (PHC) device to the Linux PTP stack to synchronize the system clock to its ToD information using phc2sys utility of the Linux PTP stack.
 
-**qsfp-mem.ko** - _Legacy design; will not be submitted upstream_
-> Memory based QSFP support: Adds support for a QSFP controller that shadows the QSFP module's memory pages in memory.
+**qsfp-mem-dfl.ko** - _Legacy design; will not be submitted upstream_
+> Memory based QSFP support: Adds a DFL driver for a QSFP controller that shadows the QSFP module's memory pages in memory.
+
+**qsfp-mem-platform.ko** - _Legacy design; will not be submitted upstream_
+> Memory based QSFP support: Adds a platform driver for a QSFP controller that shadows the QSFP module's memory pages in memory.
+
+**qsfp-mem-core.ko** - _Legacy design; will not be submitted upstream_
+> Memory based QSFP support: Adds the core driver code for a QSFP controller that shadows the QSFP module's memory pages in memory. This code is leveraged for both the DFL and platform versions of the qsfp-mem driver.
 
 **regmap-indirect-register.ko** - _Yet to be upstreamed_
 > Support for generic indirect-register mechanism for accessing IP register space.
