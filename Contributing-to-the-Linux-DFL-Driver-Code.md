@@ -15,6 +15,6 @@ accepted upstream and therefore you cannot upstream the changes yet.
 help for you to have the changes in linux-dfl now.
 
 For all of the above cases, you can submit your changes as a pull request
-against the fpga-ofs-dev-5.15-lts branch. If you are not providing a simple bug
+against the fpga-ofs-dev-6.1-lts branch. If you are not providing a simple bug
 fix, then please include your plans and timeline for upstreaming the code either
 in the commit message or as a comment in your pull request.
