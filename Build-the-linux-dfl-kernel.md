@@ -55,13 +55,15 @@ If you would like to make additional changes to your config, the recommended way
 
     make menuconfig
 
-You may find that your kernel fails to build due to a missing certificate for [module signature verification](https://www.kernel.org/doc/html/v6.1/admin-guide/module-signing.html):
+You may find that your kernel fails to build due to missing certificates for [module signature verification](https://www.kernel.org/doc/html/v6.1/admin-guide/module-signing.html):
 
     make[5]: *** No rule to make target 'debian/canonical-certs.pem', needed by 'certs/x509_certificate_list'.  Stop.
+    make[5]: *** No rule to make target 'debian/canonical-revoked-certs.pem', needed by 'certs/x509_revocation_list'.  Stop.
 
-In this case, clear the list of additional trusted keys:
+In this case, clear the additional trusted and revocation keyrings:
 
     scripts/config --set-str SYSTEM_TRUSTED_KEYS ''
+    scripts/config --set-str SYSTEM_REVOCATION_KEYS ''
 
 ## Build the kernel
 
