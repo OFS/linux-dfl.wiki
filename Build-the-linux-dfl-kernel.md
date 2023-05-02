@@ -55,6 +55,14 @@ If you would like to make additional changes to your config, the recommended way
 
     make menuconfig
 
+You may find that your kernel fails to build due to a missing certificate for [module signature verification](https://www.kernel.org/doc/html/v6.1/admin-guide/module-signing.html):
+
+    make[5]: *** No rule to make target 'debian/canonical-certs.pem', needed by 'certs/x509_certificate_list'.  Stop.
+
+In this case, clear the list of additional trusted keys:
+
+    scripts/config --set-str SYSTEM_TRUSTED_KEYS ''
+
 ## Build the kernel
 
 Linux kernel builds take advantage of multiple processors to parallelize the build process. You can see how many processors are available to you with the nproc command, and then specify how many make threads you want to use with the -j option. Note that number of threads can exceed the number of processors. In this case, I am setting the number of threads to the number of processors in the system.
