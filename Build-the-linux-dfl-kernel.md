@@ -82,4 +82,4 @@ If you want to build a .rpm or .deb kernel package, then you can skip the previo
 
 If you are concerned about the size of the resulting package and binaries, you can significantly reduce the size of the package and object files by using the make variable INSTALL_MOD_STRIP. For example:
 
-    make INSTALL_MOD_STRIP=1 binrpm-pkg
+    make -j `nproc` INSTALL_MOD_STRIP=1 binrpm-pkg
