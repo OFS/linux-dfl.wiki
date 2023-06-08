@@ -16,7 +16,7 @@ Package names for the build tools can vary by  distribution. The following links
 
 ## Prepare the Kernel Source
 
-    git clone https://github.com/OPAE/linux-dfl.git
+    git clone https://github.com/OFS/linux-dfl
     cd linux-dfl
     git checkout fpga-ofs-dev-6.1-lts
 
