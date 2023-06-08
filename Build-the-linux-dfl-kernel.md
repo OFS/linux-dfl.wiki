@@ -83,3 +83,20 @@ If you want to build a .rpm or .deb kernel package, then you can skip the previo
 If you are concerned about the size of the resulting package and binaries, you can significantly reduce the size of the package and object files by using the make variable INSTALL_MOD_STRIP. For example:
 
     make -j `nproc` INSTALL_MOD_STRIP=1 binrpm-pkg
+
+## Install the kernel package
+
+After building or downloading a binary kernel package, e.g., provided as part of an [OFS release](https://github.com/orgs/OFS/discussions/categories/announcements), you may install and set the kernel as default for the GRUB2 boot loader as follows.
+
+### Fedora and RHEL
+
+    sudo dnf install ~/rpmbuild/RPMS/x86_64/kernel*-6.1.30_dfl_01743_g76f172659f6a-1.x86_64.rpm
+    sudo grubby --set-default /boot/vmlinuz-6.1.30-dfl-01743-g76f172659f6a
+
+### Debian and Ubuntu
+
+See [Manually Setting a Specific Kernel as the Default](https://help.ubuntu.com/community/Grub2/Submenus#Manually_Setting_a_Specific_Kernel_as_the_Default) on the supported values for `GRUB_DEFAULT`.
+
+    sudo apt install ../linux*_6.1.30-dfl-01743-g76f172659f6a-3_amd64.deb
+    sudo editor /etc/default/grub  # modify GRUB_DEFAULT
+    sudo update-grub
