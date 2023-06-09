@@ -95,8 +95,8 @@ After building or downloading a binary kernel package, e.g., provided as part of
 
 ### Debian and Ubuntu
 
-See [Manually Setting a Specific Kernel as the Default](https://help.ubuntu.com/community/Grub2/Submenus#Manually_Setting_a_Specific_Kernel_as_the_Default) on the supported values for `GRUB_DEFAULT`.
-
     sudo apt install ../linux*_6.1.30-dfl-01743-g76f172659f6a-3_amd64.deb
     sudo editor /etc/default/grub  # modify GRUB_DEFAULT
     sudo update-grub
+
+See [Manually Setting a Specific Kernel as the Default](https://help.ubuntu.com/community/Grub2/Submenus#Manually_Setting_a_Specific_Kernel_as_the_Default) on the supported values for `GRUB_DEFAULT`.
