@@ -1,6 +1,8 @@
 # Build the linux-dfl kernel
 One option for using the linux-dfl driver is to simply build the desired kernel from the linux-dfl repo and install it on your system. This should just work for recent distributions; for older distributions you may run into incompatibilities.
 
+If you already have a kernel package from an OFS release, you can skip to "Install the kernel package". 
+
 ## Install Development Packages for Your OS
 Before you can build a kernel on your system, you will need to make sure that
 you have the necessary build packages. The necessary tools can be installed
