@@ -94,11 +94,14 @@ After building or downloading a binary kernel package, e.g., provided as part of
 
     sudo dnf install ~/rpmbuild/RPMS/x86_64/kernel*-6.1.30_dfl_01743_g76f172659f6a-1.x86_64.rpm
     sudo grubby --set-default /boot/vmlinuz-6.1.30-dfl-01743-g76f172659f6a
+    sudo grubby --update-kernel=ALL --args='intel_iommu=on pci=realloc'
 
 ### Debian and Ubuntu
 
     sudo apt install ../linux*_6.1.30-dfl-01743-g76f172659f6a-3_amd64.deb
-    sudo editor /etc/default/grub  # modify GRUB_DEFAULT
+    sudo editor /etc/default/grub
+    # modify GRUB_DEFAULT to set default kernel
+    # modify GRUB_CMDLINE_LINUX to set kernel command-line arguments
     sudo update-grub
 
 See [Manually Setting a Specific Kernel as the Default](https://help.ubuntu.com/community/Grub2/Submenus#Manually_Setting_a_Specific_Kernel_as_the_Default) on the supported values for `GRUB_DEFAULT`.
